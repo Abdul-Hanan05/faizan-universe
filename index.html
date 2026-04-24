@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faizan's Universe | Exclusive Access</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Space+Grotesk', sans-serif;
+            overflow: hidden;
+        }
+        .gradient-text {
+            background: linear-gradient(90deg, #ff00cc, #3333ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        @keyframes floating {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        .glow {
+            box-shadow: 0 0 50px rgba(255, 0, 204, 0.2);
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center h-screen bg-black">
+
+    <div class="absolute top-0 left-0 w-full h-full overflow-hidden -z-10 opacity-30">
+        <div class="absolute top-[-10%] left-[-10%] w-72 h-72 bg-purple-600 rounded-full blur-[120px]"></div>
+        <div class="absolute bottom-[-10%] right-[-10%] w-72 h-72 bg-blue-600 rounded-full blur-[120px]"></div>
+    </div>
+
+    <div class="text-center px-4">
+        <h1 class="text-5xl md:text-8xl font-bold tracking-tighter mb-4 floating">
+            WELCOME TO <br>
+            <span class="gradient-text uppercase">Faizan's Universe</span>
+        </h1>
+        
+        <p class="text-gray-400 text-lg md:text-2xl mb-8 tracking-widest uppercase">
+            Hahaha... You just walked into the trap!
+        </p>
+
+        <div class="flex flex-col items-center">
+            <button onclick="alert('Access Denied! Faizan is too busy being awesome.')" 
+                    class="px-8 py-3 bg-white text-black font-bold rounded-full hover:scale-105 transition-transform glow">
+                ENTER VOID
+            </button>
+            <p class="mt-6 text-xs text-gray-600 uppercase tracking-tighter">
+                Secure Connection Established... Maybe.
+            </p>
+        </div>
+    </div>
+
+    <footer class="fixed bottom-10 w-full text-center text-gray-500 text-sm">
+        &copy; 2026 The Legend of Faizan. No Rights Reserved.
+    </footer>
+
+</body>
+</html>
